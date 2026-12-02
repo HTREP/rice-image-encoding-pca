@@ -51,6 +51,3 @@ Third principal component (PC3) of the same fields:
 
 ![PC3](figures/pca_pc3.png)
 
-## License
-
-Code: MIT License (see `LICENSE`). Data: CC BY 4.0.
